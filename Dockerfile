@@ -1,5 +1,5 @@
 FROM python
-WORKDIR /shiva
+WORKDIR /sai
 COPY req.txt .
 RUN pip install -r req.txt
 COPY . .
